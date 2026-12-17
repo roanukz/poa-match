@@ -2,7 +2,7 @@
 
 **Live page: [roanukz.github.io/poa-match](https://roanukz.github.io/poa-match/)**. It reads in two minutes, and then you can review 12 letters yourself.
 
-A small working demo. Software reads a power of attorney letter and compares the name and ID number to the account on file. A person still decides every letter, on a screen that makes each flag demand an answer. **Every letter, name, company and ID number here is made up.**
+Today, a human looks at every power of attorney letter to make sure the name and SSN match the data file. The hypothesis: OCR or AI can do those checks, and a human still says yes, on a screen that makes each flag demand an answer. This is a small working demo that tests it. **Every letter, name, company and ID number here is made up.**
 
 The page is one file, `docs/index.html`, and it makes no network requests.
 

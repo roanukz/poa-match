@@ -53,6 +53,6 @@
 
   <rect x="545" y="484" width="110" height="5" rx="2.5" fill="#4a9bb0"/>
 
-  <text x="600" y="536" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" fill="#c8ced7">Software compares the letter to the file.</text>
+  <text x="600" y="536" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" fill="#c8ced7">Can OCR or AI do the checks a human does?</text>
   <text x="600" y="570" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" fill="#c8ced7">Six readers, scored on accuracy and cost.</text>
 </svg>

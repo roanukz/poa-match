@@ -77,3 +77,9 @@
 - **Not applied.** The longer layout the author's other project pages use, with a summary in six parts. It does not fit in two minutes.
 - **Tests.** 18 pass. Six are new: reading time, screenshots, the cost table, the share card and author tags, the license, and no long dashes in any file.
 - **Still not done.** Roanuk's own blind review of the letters, and publishing, which waits for his "proceed".
+
+## 2026-12-17: the opening line states the premise and the hypothesis
+
+- **Why.** The opening began with the word "Software" and went straight to the result. Roanuk asked for an opening that sets up the premise and the hypothesis first.
+- **Now.** Three sentences: what happens today (a human looks at every letter to make sure the name and SSN match the data file), the hypothesis (OCR or AI can do those checks, and a human still says yes), and the result (none of the 10 planted problems got through). The page description, the share card's first line and the README's first paragraph say the same.
+- **Trimmed to keep two minutes.** The line under "What the reviewer sees" is one sentence, and the sentence that each reader read the letters once now sits only in the folded scorecard. No number changed.

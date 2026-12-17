@@ -3,10 +3,10 @@
 <title>Does This Power of Attorney Match?</title>
 <meta name="claude:search" content="A two minute working demo about checking power of attorney letters against account records, using made-up data. It shows three screenshots of the review screen, a table comparing six document readers on accuracy and cost per 1,000 letters, and lets you review 12 letters yourself: each flag needs an answer before Approve or Reject unlocks, and a summary shows what you caught. Also called a document match check or a human in the loop review demo.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Software reads made-up power of attorney letters and compares the name and ID number to the account on file. A person still decides every letter. Six readers are compared on accuracy and cost.">
+<meta name="description" content="Today, a human looks at every power of attorney letter to make sure the name and SSN match the data file. This demo tests whether OCR or AI can do those checks while a human still says yes. Six readers compared on accuracy and cost, on made-up data.">
 <meta name="author" content="Roanuk Zaman">
 <meta property="og:title" content="Does This Power of Attorney Match?">
-<meta property="og:description" content="Software reads made-up power of attorney letters and compares the name and ID number to the account on file. A person still decides every letter. Six readers are compared on accuracy and cost.">
+<meta property="og:description" content="Today, a human looks at every power of attorney letter to make sure the name and SSN match the data file. This demo tests whether OCR or AI can do those checks while a human still says yes. Six readers compared on accuracy and cost, on made-up data.">
 <meta property="og:image" content="https://roanukz.github.io/poa-match/og-image.png">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1254">
@@ -38,12 +38,12 @@ figure.shot{margin:18px 0 26px}figure.shot img{display:block;width:100%;height:a
 @media (max-width:699.98px){figure.shot img{max-width:366px}}</style>
 <h1>Does This Power of Attorney Match?</h1>
 <div class="pill">Every name, company and ID number here is made up</div>
-<p class="lede">Software read 50 made-up power of attorney letters, checked each name and ID number against the account on file, and passed none of the 10 with a planted problem. A person still decides every letter.</p>
+<p class="lede">Today, a human looks at every power of attorney letter to make sure the name and SSN match the data file. The hypothesis: OCR or AI can do those checks, and a human still says yes. On 50 made-up letters, none of the 10 planted problems got through.</p>
 <p class="by mute">Roanuk Zaman · A two minute read · <a href="https://github.com/roanukz/poa-match">View the source</a></p>
 <div class="facts">__FACTS__</div>
 
 <h2 id="screen">What the reviewer sees</h2>
-<p>A lender must confirm that a debt settlement company's power of attorney letter matches the consumer on file. Here, software compares and a person decides.</p>
+<p>A debt settlement company sends the letter to a lender so it can negotiate for a consumer.</p>
 <figure class="shot">__PIC_MISMATCH__<figcaption><b>A wrong digit is caught.</b> The digit is marked, and Approve and Reject stay locked until the reviewer answers.</figcaption></figure>
 <figure class="shot">__PIC_UNREADABLE__<figcaption><b>A poor scan is not guessed at.</b> The reviewer is asked to read the name.</figcaption></figure>
 <figure class="shot">__PIC_MATCH__<figcaption><b>A harmless difference raises no flag.</b> Capitals on the letter, same name on file.</figcaption></figure>
@@ -57,7 +57,7 @@ table.rd th{vertical-align:bottom}table.rd td:first-child{white-space:nowrap}tab
  table.rd td:first-child{display:block;text-align:left;font-weight:650;padding-bottom:4px}table.rd td:first-child::before{content:none}}</style>
 <h2 id="scorecard">On these letters, the cheapest Claude model matched the most expensive</h2>
 <div class="card"><table class="rd">__COMPARE__</table></div>
-<p>Each reader read the same 50 letters once. None wrongly flagged a clean letter. The Claude models made the same calls, so only price separates them. Small test: 10 of 10 still allows a miss rate near one in four.</p>
+<p>No reader wrongly flagged a clean letter. The Claude models made the same calls, so only price separates them. Small test: 10 of 10 still allows a miss rate near one in four.</p>
 <p><b>The bars were set before the test.</b> __BARLINE__</p>
 <details class="more"><summary>The four bars and full scorecard</summary>
 <div class="card" id="bars"><h3>The bars, for the main reader</h3><ul>__BARS__</ul><p style="margin:10px 0 0">__VERDICT__</p></div>
