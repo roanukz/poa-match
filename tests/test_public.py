@@ -67,3 +67,11 @@ def test_no_long_dashes_in_any_tracked_text_file():
     for n in names:
         if n.endswith((".md", ".py", ".html", ".yaml", ".json", ".svg", ".csv", ".txt")) or n in ("LICENSE", ".gitignore"):
             assert not re.search(DASHES, open(n, encoding="utf-8").read()), n
+
+def test_recommendation_is_where_a_scan_finds_it():
+    """Three recommendations, each led by a bolded line, under the results and above the first screenshot. The prices in it are the table's."""
+    got = looks(1280, "({leads: [...document.querySelectorAll('#recommend li > b:first-child')].map(b => b.textContent), text: document.querySelector('#recommend').innerText, "
+                      "facts: document.querySelector('.facts').getBoundingClientRect().top, rec: document.querySelector('#recommend').getBoundingClientRect().top, shot: document.querySelector('figure.shot').getBoundingClientRect().top, "
+                      "costs: [...document.querySelectorAll('table.rd tbody tr')].map(r => r.cells[5].textContent).filter(c => c !== '$0')})")
+    assert len(got["leads"]) == 3 and got["facts"] < got["rec"] < got["shot"], got
+    assert got["costs"][0] in got["text"] and got["costs"][-1] in got["text"], got  # cheapest and most expensive, as the table orders them

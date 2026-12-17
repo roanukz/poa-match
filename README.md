@@ -6,6 +6,12 @@ Today, a human looks at every power of attorney letter to make sure the name and
 
 The page is one file, `docs/index.html`, and it makes no network requests.
 
+## What I recommend
+
+1. **Start with the cheapest Claude model.** It made the same calls as the most expensive, for $0.32 per 1,000 letters instead of $17.33.
+2. **Keep the human yes, but lock it until each flag is answered.** With one-click approval on an earlier project, I caught 0 of 17 problems.
+3. **Test it on real letters before relying on it.** This test is small: 10 of 10 still allows a miss rate near one in four.
+
 ## What the reviewer sees
 
 These are screenshots of the review screen itself, on three letters from the practice set.
@@ -61,7 +67,7 @@ The two local readers have already read the test letters once, and their run fil
 
 `python src/reader_claude.py data/practice MODEL_ID` reads the practice letters with a Claude vision model and needs an API key in `.env`. Each of the four models has already read the test letters once, and those run files are the record too.
 
-The tests hold the page to its promises: it reads in two minutes (at most 476 words on screen before the optional review), the screenshots in it are the files in `docs/screens`, every reader has a row with its cost, and the page asks the network for nothing.
+The tests hold the page to its promises: it reads in two minutes (at most 476 words on screen before the optional review), the screenshots in it are the files in `docs/screens`, every reader has a row with its cost, the recommendation sits above the first screenshot with the table's prices in it, and the page asks the network for nothing.
 
 On macOS 13, where Playwright has no Chromium of its own, the browser tests and `src/shots.py` use the installed Google Chrome.
 

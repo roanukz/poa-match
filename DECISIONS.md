@@ -83,3 +83,11 @@
 - **Why.** The opening began with the word "Software" and went straight to the result. Roanuk asked for an opening that sets up the premise and the hypothesis first.
 - **Now.** Three sentences: what happens today (a human looks at every letter to make sure the name and SSN match the data file), the hypothesis (OCR or AI can do those checks, and a human still says yes), and the result (none of the 10 planted problems got through). The page description, the share card's first line and the README's first paragraph say the same.
 - **Trimmed to keep two minutes.** The line under "What the reviewer sees" is one sentence, and the sentence that each reader read the letters once now sits only in the folded scorecard. No number changed.
+
+## 2026-12-17: results and a recommendation where a scan finds them
+
+- **Why.** Roanuk asked for the results and what they mean for a business to stand out, so that a reader who only scans the page sees what is being recommended.
+- **Now.** The four numbers carry the label "The results". Under them, above the first screenshot, a set-apart box titled "What I recommend" holds three lines, each led by a highlighted sentence: start with the cheapest Claude model, keep the human yes but lock it until each flag is answered, and test on real letters before relying on it.
+- **Each line rests on a number already on the page.** The two prices come from the cost table and are filled in by the build. The 0 of 17 is the earlier one-click review check. The one in four is the room that 10 of 10 leaves on a test this small.
+- **Trimmed to keep two minutes.** The paragraph under the cost table and the "Why lock the buttons?" paragraph said the same things, so they are gone, and the line under "What this doesn't show" is shorter. The page shows 473 words against 476.
+- **Tests.** 19 pass. The new one checks that the box has three led lines, sits between the results and the first screenshot, and carries the table's lowest and highest price.

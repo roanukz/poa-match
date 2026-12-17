@@ -62,7 +62,7 @@ def crow(e):
     return f"<tr><td>{short(e)}</td>" + "".join(f'<td class="n" data-l="{l}">{v}</td>' for l, v in zip(COLS, vals)) + "</tr>"
 compare_html = "<thead><tr><th>Reader</th>" + "".join(f'<th class="n">{l}</th>' for l in COLS) + "</tr></thead><tbody>" + "".join(crow(e) for e in engines) + "</tbody>"
 
-cheap = min(api, key=per_thousand)
+cheap, dear = min(api, key=per_thousand), max(api, key=per_thousand)  # the recommendation on the page names both prices
 facts = [(f"0 of {NP}", "problem letters passed, by any reader"),
          (f"{sp['planted_mismatch']} of {NP}", "flagged by the free main reader. The bar was 8."),
          (f"{NP} of {NP}", "flagged by each of four Claude models"),
@@ -101,7 +101,7 @@ def picture(name):
 html = open("src/page_template.html").read().replace("__VERDICT__", verdict).replace("__NOTE__", note)
 for name in ALT: html = html.replace(f"__PIC_{name.upper()}__", picture(name))
 html = (html.replace("__ROWS__", "".join(row(e) for e in engines)).replace("__BARS__", bars_html).replace("__TYPES__", types_html)
-        .replace("__COMPARE__", compare_html).replace("__FACTS__", facts_html).replace("__BARLINE__", barline)
+        .replace("__COMPARE__", compare_html).replace("__FACTS__", facts_html).replace("__BARLINE__", barline).replace("__CHEAP__", money(cheap)).replace("__DEAR__", money(dear))
         .replace("__NREVIEW__", str(len(letters))).replace("__DATA__", json.dumps({"letters": letters})))
 assert not re.findall(r"__[A-Z_]+__", html.split("<script>")[0]), "a slot in the template was left empty"
 os.makedirs("docs", exist_ok=True); open("docs/index.html", "w").write(html)
