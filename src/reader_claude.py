@@ -3,8 +3,10 @@
 Needs an API key in the ANTHROPIC_API_KEY environment variable, or in a .env file in the repo root (.env is in .gitignore).
 Usage:   python src/reader_claude.py data/practice MODEL_ID
          python src/reader_claude.py data/test MODEL_ID        (once per model)
-Status:  the comparison rules are covered by tests/test_claude_label.py. The API call itself has not been run yet,
-         so try it on data/practice first and fix anything the API rejects before the test letters are read."""
+Status:  the comparison rules are covered by tests/test_claude_label.py. The API call was first run on data/practice
+         on 2026-12-17 and fixed there (see DECISIONS.md). The prompt and this script do not change after a test run.
+Each model runs with its own default settings: no thinking or effort setting is sent, and no fallback model is named,
+so a reply always comes from the model in the run file's name. A reply the model declines to give counts as not read."""
 import sys, os, re, csv, json, time, base64
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -16,6 +18,9 @@ PROMPT = (
     'not the signature) and "id_number" (the nine-digit ID number exactly as printed). '
     "If you cannot read a field with certainty, return null for that field. Never guess a character."
 )
+# Room for the reply and for the thinking these models do before it. At the first cap of 200, one model used all of it
+# on thinking and returned no reply (practice letters, 2026-12-17).
+MAX_TOKENS = 4000
 
 
 def load_key():
@@ -57,12 +62,12 @@ def label(name, idn, rec):
 def read(client, model, path):
     b64 = base64.standard_b64encode(open(path, "rb").read()).decode()
     msg = client.messages.create(
-        model=model, max_tokens=200,
+        model=model, max_tokens=MAX_TOKENS,
         messages=[{"role": "user", "content": [
             {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b64}},
             {"type": "text", "text": PROMPT}]}])
     text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
-    return text, msg.usage.input_tokens, msg.usage.output_tokens
+    return text, msg.usage.input_tokens, msg.usage.output_tokens, msg.stop_reason
 
 
 def price_for(model):
@@ -77,16 +82,16 @@ def main(folder, model):
     recs = list(csv.DictReader(open(f"{folder}/file.csv")))
     out, bad, tin, tout, t0 = {}, [], 0, 0, time.time()
     for rec in recs:
-        text, a, b = read(client, model, f"{folder}/letters/{rec['letter_id']}.png")
+        text, a, b, stop = read(client, model, f"{folder}/letters/{rec['letter_id']}.png")
         tin += a
         tout += b
         name, idn, ok = parse(text)
         if not ok:
-            bad.append({"letter_id": rec["letter_id"], "reply": text[:300]})
+            bad.append({"letter_id": rec["letter_id"], "stop_reason": stop, "reply": text[:300]})
         out[rec["letter_id"]] = label(name, idn, rec)
     p = price_for(model)
     cost = None if not p else round((tin * p["input_per_million"] + tout * p["output_per_million"]) / 1e6 / len(recs), 6)
-    json.dump({"engine": model, "seconds_per_letter": round((time.time() - t0) / len(recs), 2), "input_tokens": tin,
+    json.dump({"engine": model, "max_tokens": MAX_TOKENS, "seconds_per_letter": round((time.time() - t0) / len(recs), 2), "input_tokens": tin,
                "output_tokens": tout, "cost_per_letter": cost, "replies_not_json": bad, "letters": out},
               open(f"{folder}/run_{model}.json", "w"), indent=1)
     print(f"{model}: {len(recs)} letters, {tin} input tokens, {tout} output tokens, cost per letter {cost}, replies that were not JSON: {len(bad)}")
