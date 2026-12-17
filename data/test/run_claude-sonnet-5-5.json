@@ -1,0 +1,561 @@
+{
+ "engine": "claude-sonnet-5-5",
+ "max_tokens": 4000,
+ "seconds_per_letter": 1.83,
+ "input_tokens": 91000,
+ "output_tokens": 7007,
+ "cost_per_letter": 0.005041,
+ "replies_not_json": [],
+ "letters": {
+  "L001": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-55-1824",
+   "read_name": "Tessa Castellano",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L002": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-40-2918",
+   "read_name": "MAYA OKONKWO",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L003": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-18-5513",
+   "read_name": "Daniel Benitez",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L004": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-50-3797",
+   "read_name": "Graham Marchetti",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L005": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-52-1159",
+   "read_name": "Kofi Benitez",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L006": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-70-1884",
+   "read_name": "Declan Benitez",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L007": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-12-9605",
+   "read_name": "Declan Pemberton",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L008": {
+   "label": "mismatch",
+   "fields": {
+    "id": "differs",
+    "name": "differs"
+   },
+   "read_id": "000-96-2808",
+   "read_name": "Lucia Petrosyan",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L009": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-50-1810",
+   "read_name": "Kofi Holloway",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L010": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-42-7613",
+   "read_name": "Yvonne Adeyemi",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L011": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-38-9720",
+   "read_name": "Rafael Kowalczyk",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L012": {
+   "label": "mismatch",
+   "fields": {
+    "id": "match",
+    "name": "differs"
+   },
+   "read_id": "000-38-7682",
+   "read_name": "Bianca Lachance",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L013": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-71-6214",
+   "read_name": "Renee Vandermeer",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L014": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-82-9510",
+   "read_name": "Declan Eastwood",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L015": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-39-6135",
+   "read_name": "Tobias Drummond",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L016": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-67-2530",
+   "read_name": "Owen W. Marchetti",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L017": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-32-8362",
+   "read_name": "LEILA DRUMMOND",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L018": {
+   "label": "mismatch",
+   "fields": {
+    "id": "differs",
+    "name": "differs"
+   },
+   "read_id": "000-43-4015",
+   "read_name": "Maya Rasmussen",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L019": {
+   "label": "mismatch",
+   "fields": {
+    "id": "differs",
+    "name": "match"
+   },
+   "read_id": "000-61-5377",
+   "read_name": "Naomi Osei",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L020": {
+   "label": "mismatch",
+   "fields": {
+    "id": "differs",
+    "name": "match"
+   },
+   "read_id": "000-08-4343",
+   "read_name": "Caleb Adeyemi",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L021": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-25-8014",
+   "read_name": "Okonkwo, Nolan",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L022": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-55-6690",
+   "read_name": "Lucia Benitez",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L023": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-20-1549",
+   "read_name": "Ingrid Sorensen",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L024": {
+   "label": "mismatch",
+   "fields": {
+    "id": "differs",
+    "name": "match"
+   },
+   "read_id": "000-78-4895",
+   "read_name": "Naomi Mwangi",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L025": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-97-7889",
+   "read_name": "Nakamura, Andre",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L026": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-74-3484",
+   "read_name": "Elena Osei",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L027": {
+   "label": "mismatch",
+   "fields": {
+    "id": "differs",
+    "name": "match"
+   },
+   "read_id": "000-76-3529",
+   "read_name": "Ingrid Yamamoto",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L028": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-73-5613",
+   "read_name": "Stuart Holloway",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L029": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-40-7996",
+   "read_name": "Tobias Petrosyan",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L030": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-26-5729",
+   "read_name": "Farah Achterberg",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L031": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-10-3005",
+   "read_name": "Renee Fitzgerald",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L032": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-58-4994",
+   "read_name": "Priya Achterberg",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L033": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-69-6264",
+   "read_name": "Graham E. Sorensen",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L034": {
+   "label": "mismatch",
+   "fields": {
+    "id": "differs",
+    "name": "match"
+   },
+   "read_id": "000-83-9423",
+   "read_name": "Nolan Holloway",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L035": {
+   "label": "mismatch",
+   "fields": {
+    "id": "match",
+    "name": "differs"
+   },
+   "read_id": "000-40-4550",
+   "read_name": "Yvonne Osei",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L036": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-20-6041",
+   "read_name": "Simone Benitez",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L037": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-84-1984",
+   "read_name": "Daniel Eastwood",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L038": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-98-5957",
+   "read_name": "Jerome Thackeray",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L039": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-56-4209",
+   "read_name": "Renee Osei",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L040": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-55-9202",
+   "read_name": "Wesley Ferreira",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L041": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-26-4861",
+   "read_name": "Bianca Halvorsen",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L042": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-72-6480",
+   "read_name": "Simone Yamamoto",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L043": {
+   "label": "mismatch",
+   "fields": {
+    "id": "match",
+    "name": "differs"
+   },
+   "read_id": "000-73-1190",
+   "read_name": "Nolan Pemberton",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L044": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-73-1496",
+   "read_name": "Marcus Carmichael",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L045": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-28-1589",
+   "read_name": "Tobias Thackeray",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L046": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-88-5259",
+   "read_name": "Priya Rasmussen",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L047": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-82-1554",
+   "read_name": "Ingrid Thackeray",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L048": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-17-5500",
+   "read_name": "Stuart Nakamura",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L049": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-23-1713",
+   "read_name": "Yvonne Achterberg",
+   "id_conf": null,
+   "name_conf": null
+  },
+  "L050": {
+   "label": "match",
+   "fields": {
+    "id": "match",
+    "name": "match"
+   },
+   "read_id": "000-56-4599",
+   "read_name": "Naomi Pemberton",
+   "id_conf": null,
+   "name_conf": null
+  }
+ }
+}

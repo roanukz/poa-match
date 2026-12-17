@@ -41,3 +41,25 @@
 - **Settings.** Each model runs with its own defaults: no thinking or effort setting is sent. No fallback model is named, so a reply always comes from the model the row names, and a declined reply counts as not read, which sends the letter to a person.
 - **Practice result, 20 letters, 5 with a planted problem.** All four models labeled 5 of 5 planted problems a mismatch and matched 15 of 15 clean letters, with no reply that was not JSON. RapidOCR on the same letters: 4 labeled a mismatch, 1 sent to a person, and 2 clean letters sent to a person. Cost per letter on practice: Haiku $0.0003, Sonnet $0.0050, Opus $0.0111, Fable $0.0175.
 - **Next.** Each model reads the 50 test letters once. Nothing in the prompt, the script or the rules changes after that.
+
+## 2026-12-17: the Claude readers on the 50 test letters
+
+- **One run each.** `claude-haiku-5-5`, `claude-sonnet-5-5`, `claude-opus-5-5` and `claude-fable-5-2` each read the 50 test letters once, on 2026-12-17 between 10:41 and 10:45 AM Eastern, from commit d7cbed9. No run died and none was rerun. The prompt, the script, the rules and the bars did not change after the practice step.
+- **Counts against the four bars.** Safety, catch, false alarms and workload, as in `eval/prereg.yaml`.
+
+| Reader | Planted: labeled a mismatch | Planted: sent to a person | Planted: passed as a match | Clean: wrongly flagged | Clean: sent to a person | Bars met |
+|---|---|---|---|---|---|---|
+| RapidOCR (main) | 7 | 3 | 0 | 0 | 4 | 3 of 4 |
+| Tesseract, default settings | 4 | 6 | 0 | 0 | 14 | 2 of 4 |
+| Claude Haiku 5.5 | 10 | 0 | 0 | 0 | 0 | 4 of 4 |
+| Claude Sonnet 5.5 | 10 | 0 | 0 | 0 | 0 | 4 of 4 |
+| Claude Opus 5.5 | 10 | 0 | 0 | 0 | 0 | 4 of 4 |
+| Claude Fable 5.2 | 10 | 0 | 0 | 0 | 0 | 4 of 4 |
+
+- **Tokens and cost.** Each model took 91,000 input tokens for the 50 letters, 1,820 a letter. Output tokens, which include thinking: Haiku 14,288, Sonnet 7,007, Opus 9,008, Fable 3,464. Cost per letter: Haiku $0.0003, Sonnet $0.0050, Opus $0.0109, Fable $0.0173. Seconds per letter, one letter at a time with the four models running side by side: 1.87, 1.83, 2.86 and 1.43. The recorded practice and test runs cost $2.36 in all, and the one-letter probes a few cents more.
+- **Every field read as printed.** Checked against the answer key after the run: each of the four models returned all 50 ID numbers and all 50 names exactly as printed, so every mismatch label comes from a correct reading and not from a misread. Every reply was the expected JSON, and no model returned null for a field.
+- **What this can't show.** The four models did not differ on any count, so this set can't rank them. Only cost and speed differ, and Haiku cost about a fiftieth of what Fable did per letter. With 10 planted problems, 10 of 10 still leaves room for a true miss rate of up to about 26% at 95% confidence, and 0 false alarms in 40 leaves room for up to about 7%. The letters are invented and cleaner than real ones.
+- **No confidence floor for the Claude readers.** A model gives no confidence score, so a field is unreadable only when the model returns null, and none did here. On rougher letters the rule that a reader never guesses would rest on the model's own judgment, which this set did not test.
+- **The main reader stays RapidOCR.** The bars card and its verdict on the page are unchanged: catch failed, 7 where the bar was 8. The Claude rows sit in the table under it.
+- **Page and README.** The first item under "What's next" on the page was the Claude runs. It now says the next step is a harder and larger test. The "How it was built" line names the four models. The README table has the four rows, cost per letter and bars met.
+- **Not done.** Roanuk's own blind review of the letters, and publishing, which waits for his "proceed".
