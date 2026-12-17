@@ -1,8 +1,22 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Does This Power of Attorney Match?</title>
-<meta name="claude:search" content="A working demo about checking power of attorney letters against account records, using made-up data. It shows a scorecard of how document readers handled 50 invented letters, then lets you review 12 letters yourself: each flag needs an answer before Approve or Reject unlocks, and a summary shows what you caught. A clean light page with a results table, letter images and a review panel. Also called a document match check or a human in the loop review demo.">
+<meta name="claude:search" content="A two minute working demo about checking power of attorney letters against account records, using made-up data. It shows three screenshots of the review screen, a table comparing six document readers on accuracy and cost per 1,000 letters, and lets you review 12 letters yourself: each flag needs an answer before Approve or Reject unlocks, and a summary shows what you caught. Also called a document match check or a human in the loop review demo.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Software reads made-up power of attorney letters and compares the name and ID number to the account on file. A person still decides every letter. Six readers are compared on accuracy and cost.">
+<meta name="author" content="Roanuk Zaman">
+<meta property="og:title" content="Does This Power of Attorney Match?">
+<meta property="og:description" content="Software reads made-up power of attorney letters and compares the name and ID number to the account on file. A person still decides every letter. Six readers are compared on accuracy and cost.">
+<meta property="og:image" content="https://roanukz.github.io/poa-match/og-image.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Does This Power of Attorney Match? A comparison where the ID number on file and the ID number on the letter differ by one digit. The digit is marked, a tag reads one digit differs, and the Approve and Reject buttons are locked.">
+<meta property="og:url" content="https://roanukz.github.io/poa-match/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Roanuk Zaman">
+<meta property="article:author" content="Roanuk Zaman">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://roanukz.github.io/poa-match/og-image.png">
 <style>
 :root{--bg:#f5f4f0;--card:#fff;--ink:#1c2430;--mute:#5a6572;--line:#d8dce2;--acc:#0b5d6b;--acc2:#e6f1f3;--bad:#a3262a;--badbg:#fbeceb;--warn:#7d5200;--warnbg:#fcf1d8;--ok:#1d6b3a;--okbg:#e4f3e8}
 @media (prefers-color-scheme:dark){:root{--bg:#12161b;--card:#1b2129;--ink:#e8ecf1;--mute:#a3adb9;--line:#333c47;--acc:#6cc5d3;--acc2:#1f3238;--bad:#ff9a9a;--badbg:#3a2021;--warn:#f0c36a;--warnbg:#3a3018;--ok:#7fd49b;--okbg:#1d3325}}
@@ -15,24 +29,49 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 10px
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}.badc{color:var(--bad);font-weight:700}.scroll{overflow-x:auto}.nw{white-space:nowrap}@media (max-width:520px){table.cmp{font-size:13.5px}table.cmp td,table.cmp th{padding:7px 5px}table.cmp .chip{font-size:11px;padding:1px 6px}}.mono{font-family:ui-monospace,Menlo,Consolas,monospace;white-space:nowrap}
 button{font:inherit;cursor:pointer}.go{background:var(--acc);color:var(--card);border:0;border-radius:8px;padding:11px 22px;font-weight:650;min-height:44px}.go.reject{background:var(--bad)}.go:disabled{opacity:.35;cursor:not-allowed}
 </style></head><body><main>
-<style>.pill{display:inline-block;background:var(--warnbg);color:var(--warn);border-radius:99px;padding:5px 14px;font-size:14px;font-weight:650;margin:6px 0 14px}.lede{font-size:18px;max-width:820px}.by{font-size:14px}</style>
+<style>.pill{display:inline-block;background:var(--warnbg);color:var(--warn);border-radius:99px;padding:5px 14px;font-size:14px;font-weight:650;margin:6px 0 14px}.lede{font-size:19px;line-height:1.5}.by{font-size:14px}
+main>p,main>ol,figure.shot figcaption{max-width:780px}main>ol{padding-left:22px}main>ol li{margin:6px 0}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 6px}.facts div{background:var(--acc2);border-radius:10px;padding:12px 14px}.facts b{display:block;font-size:27px;line-height:1.2}.facts span{font-size:14px;color:var(--mute)}
+@media (max-width:759.98px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts b{font-size:23px}}
+/* The screenshots are pictures of the review screen further down this page. Phones get the picture taken at a phone's width. */
+figure.shot{margin:18px 0 26px}figure.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}figure.shot figcaption{margin-top:9px}
+@media (max-width:699.98px){figure.shot img{max-width:366px}}</style>
 <h1>Does This Power of Attorney Match?</h1>
-<div class="pill">Every letter, name, company and ID number on this page is made up</div>
-<p class="lede">When a consumer hires a debt settlement company, the company sends the lender a power of attorney so it can negotiate for the consumer. Someone at the lender has to confirm the letter belongs to the consumer on file. In this demo, software reads each letter and compares the name and ID number to the file, and a person still approves every letter, on a screen that makes each flag demand an answer.</p>
-<p class="by mute">Roanuk Zaman · <a href="https://github.com/roanukz">github.com/roanukz</a></p>
-<div class="card"><h3>Why the screen matters more than the reader</h3>
-<p>On my <a href="https://roanukz.github.io/tax-agent-ask">tax agent</a>, I tested a review screen where one click cleared every flag. I approved 24 drafts at a median of 10.5 seconds each and caught 0 of 17 problems. A lender that requires a human yes gets a signature that way, not a review. So on this screen, each flag needs an answer before Approve or Reject unlocks, and the page measures what the reviewer catches.</p></div>
+<div class="pill">Every name, company and ID number here is made up</div>
+<p class="lede">Software read 50 made-up power of attorney letters, checked each name and ID number against the account on file, and passed none of the 10 with a planted problem. A person still decides every letter.</p>
+<p class="by mute">Roanuk Zaman · A two minute read · <a href="https://github.com/roanukz/poa-match">View the source</a></p>
+<div class="facts">__FACTS__</div>
 
-<style>#scorecard ul{list-style:none;padding:0;margin:8px 0}#scorecard li{margin:7px 0}details{margin-top:10px}summary{cursor:pointer;color:var(--acc);font-weight:600}</style>
-<h2 id="scorecard">What the readers did with 50 letters</h2>
-<p>I set four bars before reading any test result, tuned the reader on a separate practice set of 20 letters, and ran the 50 test letters once. Ten letters carry a planted problem. Forty are clean, and some of those are written differently from the file or scanned badly.</p>
-<div class="card"><h3>The bars, for the main reader</h3><ul>__BARS__</ul><p style="margin:10px 0 0">__VERDICT__</p></div>
+<h2 id="screen">What the reviewer sees</h2>
+<p>A lender must confirm that a debt settlement company's power of attorney letter matches the consumer on file. Here, software compares and a person decides.</p>
+<figure class="shot">__PIC_MISMATCH__<figcaption><b>A wrong digit is caught.</b> The digit is marked, and Approve and Reject stay locked until the reviewer answers.</figcaption></figure>
+<figure class="shot">__PIC_UNREADABLE__<figcaption><b>A poor scan is not guessed at.</b> The reviewer is asked to read the name.</figcaption></figure>
+<figure class="shot">__PIC_MATCH__<figcaption><b>A harmless difference raises no flag.</b> Capitals on the letter, same name on file.</figcaption></figure>
+<p><b>Why lock the buttons?</b> On my <a href="https://roanukz.github.io/tax-agent-ask">tax agent</a>, one click cleared every flag. I approved 24 drafts at a median of 10.5 seconds each and caught 0 of 17 problems.</p>
+
+<style>#bars ul{list-style:none;padding:0;margin:8px 0}#bars li{margin:7px 0}details.more{margin:14px 0}details.more>summary{cursor:pointer;color:var(--acc);font-weight:600}
+/* The cost and accuracy table: a row for each reader on a wide screen, a small card for each reader on a phone, so it never scrolls sideways. */
+table.rd th{vertical-align:bottom}table.rd td:first-child{white-space:nowrap}table.rd tr:last-child td{border-bottom:0}
+@media (max-width:759.98px){table.rd thead{display:none}table.rd,table.rd tbody,table.rd tr{display:block}table.rd tr{padding:10px 0;border-bottom:1px solid var(--line)}table.rd tr:last-child{border-bottom:0}
+ table.rd td{display:flex;justify-content:space-between;gap:14px;border:0;padding:2px 0;text-align:right}table.rd td::before{content:attr(data-l);color:var(--mute);text-align:left}
+ table.rd td:first-child{display:block;text-align:left;font-weight:650;padding-bottom:4px}table.rd td:first-child::before{content:none}}</style>
+<h2 id="scorecard">On these letters, the cheapest Claude model matched the most expensive</h2>
+<div class="card"><table class="rd">__COMPARE__</table></div>
+<p>Each reader read the same 50 letters once. None wrongly flagged a clean letter. The Claude models made the same calls, so only price separates them. Small test: 10 of 10 still allows a miss rate near one in four.</p>
+<p><b>The bars were set before the test.</b> __BARLINE__</p>
+<details class="more"><summary>The four bars and full scorecard</summary>
+<div class="card" id="bars"><h3>The bars, for the main reader</h3><ul>__BARS__</ul><p style="margin:10px 0 0">__VERDICT__</p></div>
 <div class="card scroll"><table>
 <tr><th rowspan="2">Reader</th><th colspan="3">10 letters with a planted problem</th><th colspan="3">40 clean letters</th><th class="n" rowspan="2">Seconds per letter</th><th class="n" rowspan="2">Cost per letter</th><th class="n" rowspan="2">Bars met</th></tr>
 <tr><th class="n">Labeled a mismatch</th><th class="n">Sent to a person as unreadable</th><th class="n">Passed as a match</th><th class="n">Wrongly flagged</th><th class="n">Sent as unreadable</th><th class="n">Matched</th></tr>
 __ROWS__</table>
-<p class="mute" style="font-size:14px;margin:10px 0 0">__NOTE__</p>
-<details><summary>By kind of letter, main reader</summary><table><tr><th>Kind of letter</th><th class="n">Letters</th><th class="n">Mismatch</th><th class="n">Unreadable</th><th class="n">Match</th></tr>__TYPES__</table></details></div>
+<p class="mute" style="font-size:14px;margin:10px 0 0">__NOTE__</p></div>
+<div class="card scroll"><h3>By kind of letter, main reader</h3><table><tr><th>Kind of letter</th><th class="n">Letters</th><th class="n">Mismatch</th><th class="n">Unreadable</th><th class="n">Match</th></tr>__TYPES__</table></div>
+<p class="mute" style="font-size:14px">I set the four bars before reading any test result, tuned the reader on a separate practice set of 20 letters, and ran the 50 test letters once. Ten letters carry a planted problem. Forty are clean, and some of those are written differently from the file or scanned badly.</p></details>
+
+<h2 id="notes">What this doesn't show</h2>
+<p>Real letters. These are invented and cleaner than real ones, and one person built and tested this. What I'd ask a lender first:</p>
+<ol><li>What must the person confirm: name, ID number, signature, account?</li><li>How long does a review take today, and how often is a letter wrong?</li><li>Could a clean match skip the person, or does every letter need a human yes?</li></ol>
 
 <style>.rvgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}@media (max-width:900px){.rvgrid{grid-template-columns:minmax(0,1fr)}}
 .doc{max-height:84vh;overflow:auto;border:1px solid var(--line);border-radius:8px;background:#fff}.doc img{display:block;width:100%}.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;position:sticky;top:12px}
@@ -42,15 +81,13 @@ __ROWS__</table>
 .hint{color:var(--mute);font-size:14.5px;margin:14px 0 8px}.decide{display:flex;gap:10px}.stats{display:flex;flex-wrap:wrap;gap:14px;margin:6px 0 16px}.stats div{flex:1 1 180px;background:var(--acc2);border-radius:8px;padding:12px 14px}.stats b{display:block;font-size:26px}.stats span{font-size:14px;color:var(--mute)}
 /* Phones: a flag below repeats every chip that is not a match, so the chip column goes and the table fits without sideways scrolling, down to 320px wide. */
 @media (max-width:519.98px){table.cmp .st{display:none}table.cmp td{font-size:13.5px}table.cmp td,table.cmp th{padding:7px 4px}table.cmp tr>:first-child{padding-left:0}table.cmp tr>:nth-child(3){padding-right:0}table.cmp em{white-space:normal}table.cmp mark{padding:0}.panel{padding:14px 12px}}</style>
-<h2 id="review">Now you review __NREVIEW__ of them</h2>
+<h2 id="review">Try it: review __NREVIEW__ letters yourself</h2>
 <div id="rv"></div>
 
-<h2 id="notes">What this shows, and what it doesn't</h2>
-<div class="card"><p><b>It shows</b> that a reader can do the comparing and say "I can't read this" instead of guessing, and that a screen can make a person's yes mean something and then measure it.</p>
-<p><b>It doesn't show</b> how this holds up on real letters. These are invented and cleaner than real ones, one person built and tested it, and the review numbers above are yours, not a study.</p></div>
-<div class="card"><h3>What I'd ask a lender first</h3><ol><li>What must the person confirm for the review to count: the name and ID number, the signature, the account, or all of them?</li><li>How long does one review take today, and how often is a letter wrong?</li><li>Could a letter the reader calls a clean match skip the person, or does every letter need a human yes?</li></ol></div>
+<details class="more"><summary>Next steps, and how it was built</summary>
 <div class="card"><h3>What's next</h3><ol><li>A harder test. All four Claude models labeled all 50 letters correctly, so this set can't tell them apart on anything but cost. The next set needs more letters and rougher scans: skew, stamps and handwriting.</li><li>A reviewer who didn't build the screen.</li><li>Real letter layouts, with permission and with the data protected.</li></ol></div>
-<p class="mute" style="font-size:14px">How it was built: Python generates the letters and the answer key from a fixed seed. Two free readers that run locally and four Claude vision models, called through the API, each read the test letters once, and the same rules compare what they read to the file. This page replays those recorded runs and makes no network requests. Built with Claude. Not legal advice. ID numbers start with 000, which the Social Security Administration never assigns.</p>
+<p class="mute" style="font-size:14px">How it was built: Python generates the letters and the answer key from a fixed seed. Two free readers that run locally and four Claude vision models, called through the API, each read the test letters once, and the same rules compare what they read to the file. Cost per 1,000 letters is the API price of the tokens each run recorded. The three screenshots are this page's own review screen showing letters from the practice set. This page replays the recorded runs and makes no network requests. ID numbers start with 000, which the Social Security Administration never assigns.</p></details>
+<p class="mute" style="font-size:14px">Built with Claude. Not legal advice.</p>
 </main>
 <script>
 const DATA=__DATA__;const LET=DATA.letters,$=s=>document.querySelector(s);
@@ -63,7 +100,7 @@ const A={differs:[['same','Same person'],['different','Different person'],['unsu
 const chip=st=>{const m={match:['ok','Matches'],differs:['bad','Differs'],unreadable:['warn','Unreadable'],mismatch:['bad','mismatch']}[st];return `<span class="chip ${m[0]}">${m[1]}</span>`};
 function diffId(read,file){if(!read)return "<em>couldn't read</em>";let o='';for(let k=0;k<read.length;k++){const c=esc(read[k]);o+=file[k]!==read[k]?`<mark>${c}</mark>`:c}return o}
 function render(){const box=$('#rv');box.innerHTML='';
- if(!S.started){const c=el('div','card',`<p>The reader has already checked these ${LET.length} letters from the same run. Flagged letters come first. You decide every one, and each flag needs an answer before Approve or Reject unlocks. At the end you'll see what was planted and what you caught.</p>`);const b=el('button','go','Start the review');b.type='button';b.id='start';b.onclick=()=>{S.started=true;t0=Date.now();render()};c.appendChild(b);box.appendChild(c);return}
+ if(!S.started){const c=el('div','card',`<p>Optional. At the end you'll see what was planted and what you caught.</p>`);const b=el('button','go','Start the review');b.type='button';b.id='start';b.onclick=()=>{S.started=true;t0=Date.now();render()};c.appendChild(b);box.appendChild(c);return}
  if(S.i>=LET.length){summary(box);return}
  letter(box,LET[S.i])}
 function letter(box,L){const flags=Object.entries(L.fields).filter(([f,st])=>st!=='match');
