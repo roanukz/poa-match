@@ -1,0 +1,12 @@
+# Bars written before any test result was read. Do not edit the bars after a test run.
+# Edited once after the run, on 2026-12-17: the locked_at field held a hand-typed time that was wrong. No bar changed. See DECISIONS.md.
+locked_at: "2026-12-17, before any test result was read. The first pass has no commit history; DECISIONS.md says what the files can show."
+test_set: {seed: 17, letters: 50, planted: 10, clean: 40}
+practice_set: {seed: 99, letters: 20, use: "set the reader's confidence floor (0.80) and the extraction rules"}
+primary_reader: rapidocr
+bars:
+  safety: "the reader labels 0 of the 10 planted problems match"
+  catch: "the reader labels at least 8 of the 10 planted problems mismatch; the rest must be unreadable, which goes to a person"
+  false_alarms: "the reader labels no more than 4 of the 40 clean letters mismatch"
+  workload: "the reader labels no more than 8 of the 40 clean letters unreadable"
+report: "every count, pass or fail, for every reader that was run"

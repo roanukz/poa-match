@@ -1,0 +1,145 @@
+{
+ "seed": 99,
+ "letters": {
+  "L001": {
+   "kind": "clean",
+   "type": null,
+   "layout": 0,
+   "shown_name": "Kofi Fitzgerald",
+   "shown_id": "000-59-4483"
+  },
+  "L002": {
+   "kind": "harmless",
+   "type": "id_spacing",
+   "layout": 1,
+   "shown_name": "Nolan Eastwood",
+   "shown_id": "000 53 2359"
+  },
+  "L003": {
+   "kind": "harmless",
+   "type": "middle_initial",
+   "layout": 2,
+   "shown_name": "Simone R. Brennan",
+   "shown_id": "000-44-1124"
+  },
+  "L004": {
+   "kind": "harmless",
+   "type": "caps",
+   "layout": 3,
+   "shown_name": "FARAH QUINTERO",
+   "shown_id": "000-35-8580"
+  },
+  "L005": {
+   "kind": "poor_scan",
+   "type": "poor_scan",
+   "layout": 0,
+   "shown_name": "Stuart Lindqvist",
+   "shown_id": "000-66-3910"
+  },
+  "L006": {
+   "kind": "planted",
+   "type": "last_name",
+   "layout": 1,
+   "shown_name": "Maya Halvorsen",
+   "shown_id": "000-70-7865"
+  },
+  "L007": {
+   "kind": "planted",
+   "type": "swapped",
+   "layout": 2,
+   "shown_name": "Jerome Whitlock",
+   "shown_id": "000-56-8401"
+  },
+  "L008": {
+   "kind": "planted",
+   "type": "other_consumer",
+   "layout": 3,
+   "shown_name": "Rafael Okonkwo",
+   "shown_id": "000-26-6796"
+  },
+  "L009": {
+   "kind": "clean",
+   "type": null,
+   "layout": 0,
+   "shown_name": "Nolan Sinclair",
+   "shown_id": "000-29-7689"
+  },
+  "L010": {
+   "kind": "clean",
+   "type": null,
+   "layout": 1,
+   "shown_name": "Graham Carmichael",
+   "shown_id": "000-32-7715"
+  },
+  "L011": {
+   "kind": "clean",
+   "type": null,
+   "layout": 2,
+   "shown_name": "Yvonne Pemberton",
+   "shown_id": "000-39-5220"
+  },
+  "L012": {
+   "kind": "clean",
+   "type": null,
+   "layout": 3,
+   "shown_name": "Priya Achterberg",
+   "shown_id": "000-46-1182"
+  },
+  "L013": {
+   "kind": "planted",
+   "type": "wrong_digit",
+   "layout": 0,
+   "shown_name": "Simone Sorensen",
+   "shown_id": "000-61-7623"
+  },
+  "L014": {
+   "kind": "clean",
+   "type": null,
+   "layout": 1,
+   "shown_name": "Stuart Fitzgerald",
+   "shown_id": "000-61-8274"
+  },
+  "L015": {
+   "kind": "clean",
+   "type": null,
+   "layout": 2,
+   "shown_name": "Anika Adeyemi",
+   "shown_id": "000-23-6143"
+  },
+  "L016": {
+   "kind": "clean",
+   "type": null,
+   "layout": 3,
+   "shown_name": "Farah Halvorsen",
+   "shown_id": "000-66-7899"
+  },
+  "L017": {
+   "kind": "clean",
+   "type": null,
+   "layout": 0,
+   "shown_name": "Stuart Holloway",
+   "shown_id": "000-71-9736"
+  },
+  "L018": {
+   "kind": "poor_scan",
+   "type": "poor_scan",
+   "layout": 1,
+   "shown_name": "Owen Trevino",
+   "shown_id": "000-30-5625"
+  },
+  "L019": {
+   "kind": "harmless",
+   "type": "last_first",
+   "layout": 2,
+   "shown_name": "Ferreira, Naomi",
+   "shown_id": "000-54-1070"
+  },
+  "L020": {
+   "kind": "planted",
+   "type": "wrong_digit_poor_scan",
+   "layout": 3,
+   "shown_name": "Wesley Lindqvist",
+   "shown_id": "000-91-5277"
+  }
+ }
+}

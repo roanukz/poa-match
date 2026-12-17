@@ -1,0 +1,355 @@
+{
+ "seed": 17,
+ "letters": {
+  "L001": {
+   "kind": "clean",
+   "type": null,
+   "layout": 0,
+   "shown_name": "Tessa Castellano",
+   "shown_id": "000-55-1824"
+  },
+  "L002": {
+   "kind": "harmless",
+   "type": "caps",
+   "layout": 1,
+   "shown_name": "MAYA OKONKWO",
+   "shown_id": "000-40-2918"
+  },
+  "L003": {
+   "kind": "clean",
+   "type": null,
+   "layout": 2,
+   "shown_name": "Daniel Benitez",
+   "shown_id": "000-18-5513"
+  },
+  "L004": {
+   "kind": "clean",
+   "type": null,
+   "layout": 3,
+   "shown_name": "Graham Marchetti",
+   "shown_id": "000-50-3797"
+  },
+  "L005": {
+   "kind": "clean",
+   "type": null,
+   "layout": 0,
+   "shown_name": "Kofi Benitez",
+   "shown_id": "000-52-1159"
+  },
+  "L006": {
+   "kind": "clean",
+   "type": null,
+   "layout": 1,
+   "shown_name": "Declan Benitez",
+   "shown_id": "000-70-1884"
+  },
+  "L007": {
+   "kind": "clean",
+   "type": null,
+   "layout": 2,
+   "shown_name": "Declan Pemberton",
+   "shown_id": "000-12-9605"
+  },
+  "L008": {
+   "kind": "planted",
+   "type": "other_consumer",
+   "layout": 3,
+   "shown_name": "Lucia Petrosyan",
+   "shown_id": "000-96-2808"
+  },
+  "L009": {
+   "kind": "poor_scan",
+   "type": "poor_scan",
+   "layout": 0,
+   "shown_name": "Kofi Holloway",
+   "shown_id": "000-50-1810"
+  },
+  "L010": {
+   "kind": "clean",
+   "type": null,
+   "layout": 1,
+   "shown_name": "Yvonne Adeyemi",
+   "shown_id": "000-42-7613"
+  },
+  "L011": {
+   "kind": "clean",
+   "type": null,
+   "layout": 2,
+   "shown_name": "Rafael Kowalczyk",
+   "shown_id": "000-38-9720"
+  },
+  "L012": {
+   "kind": "planted",
+   "type": "last_name",
+   "layout": 3,
+   "shown_name": "Bianca Lachance",
+   "shown_id": "000-38-7682"
+  },
+  "L013": {
+   "kind": "clean",
+   "type": null,
+   "layout": 0,
+   "shown_name": "Renee Vandermeer",
+   "shown_id": "000-71-6214"
+  },
+  "L014": {
+   "kind": "clean",
+   "type": null,
+   "layout": 1,
+   "shown_name": "Declan Eastwood",
+   "shown_id": "000-82-9510"
+  },
+  "L015": {
+   "kind": "clean",
+   "type": null,
+   "layout": 2,
+   "shown_name": "Tobias Drummond",
+   "shown_id": "000-39-6135"
+  },
+  "L016": {
+   "kind": "harmless",
+   "type": "middle_initial",
+   "layout": 3,
+   "shown_name": "Owen W. Marchetti",
+   "shown_id": "000-67-2530"
+  },
+  "L017": {
+   "kind": "harmless",
+   "type": "caps",
+   "layout": 0,
+   "shown_name": "LEILA DRUMMOND",
+   "shown_id": "000-32-8362"
+  },
+  "L018": {
+   "kind": "planted",
+   "type": "other_consumer",
+   "layout": 1,
+   "shown_name": "Maya Rasmussen",
+   "shown_id": "000-43-4015"
+  },
+  "L019": {
+   "kind": "planted",
+   "type": "swapped",
+   "layout": 2,
+   "shown_name": "Naomi Osei",
+   "shown_id": "000-61-5377"
+  },
+  "L020": {
+   "kind": "planted",
+   "type": "wrong_digit_poor_scan",
+   "layout": 3,
+   "shown_name": "Caleb Adeyemi",
+   "shown_id": "000-08-4343"
+  },
+  "L021": {
+   "kind": "harmless",
+   "type": "last_first",
+   "layout": 0,
+   "shown_name": "Okonkwo, Nolan",
+   "shown_id": "000-25-8014"
+  },
+  "L022": {
+   "kind": "clean",
+   "type": null,
+   "layout": 1,
+   "shown_name": "Lucia Benitez",
+   "shown_id": "000-55-6690"
+  },
+  "L023": {
+   "kind": "clean",
+   "type": null,
+   "layout": 2,
+   "shown_name": "Ingrid Sorensen",
+   "shown_id": "000-20-1549"
+  },
+  "L024": {
+   "kind": "planted",
+   "type": "swapped",
+   "layout": 3,
+   "shown_name": "Naomi Mwangi",
+   "shown_id": "000-78-4895"
+  },
+  "L025": {
+   "kind": "harmless",
+   "type": "last_first",
+   "layout": 0,
+   "shown_name": "Nakamura, Andre",
+   "shown_id": "000-97-7889"
+  },
+  "L026": {
+   "kind": "harmless",
+   "type": "id_spacing",
+   "layout": 1,
+   "shown_name": "Elena Osei",
+   "shown_id": "000 74 3484"
+  },
+  "L027": {
+   "kind": "planted",
+   "type": "wrong_digit",
+   "layout": 2,
+   "shown_name": "Ingrid Yamamoto",
+   "shown_id": "000-76-3529"
+  },
+  "L028": {
+   "kind": "clean",
+   "type": null,
+   "layout": 3,
+   "shown_name": "Stuart Holloway",
+   "shown_id": "000-73-5613"
+  },
+  "L029": {
+   "kind": "clean",
+   "type": null,
+   "layout": 0,
+   "shown_name": "Tobias Petrosyan",
+   "shown_id": "000-40-7996"
+  },
+  "L030": {
+   "kind": "clean",
+   "type": null,
+   "layout": 1,
+   "shown_name": "Farah Achterberg",
+   "shown_id": "000-26-5729"
+  },
+  "L031": {
+   "kind": "clean",
+   "type": null,
+   "layout": 2,
+   "shown_name": "Renee Fitzgerald",
+   "shown_id": "000-10-3005"
+  },
+  "L032": {
+   "kind": "clean",
+   "type": null,
+   "layout": 3,
+   "shown_name": "Priya Achterberg",
+   "shown_id": "000-58-4994"
+  },
+  "L033": {
+   "kind": "harmless",
+   "type": "middle_initial",
+   "layout": 0,
+   "shown_name": "Graham E. Sorensen",
+   "shown_id": "000-69-6264"
+  },
+  "L034": {
+   "kind": "planted",
+   "type": "wrong_digit",
+   "layout": 1,
+   "shown_name": "Nolan Holloway",
+   "shown_id": "000-83-9423"
+  },
+  "L035": {
+   "kind": "planted",
+   "type": "last_name",
+   "layout": 2,
+   "shown_name": "Yvonne Osei",
+   "shown_id": "000-40-4550"
+  },
+  "L036": {
+   "kind": "clean",
+   "type": null,
+   "layout": 3,
+   "shown_name": "Simone Benitez",
+   "shown_id": "000-20-6041"
+  },
+  "L037": {
+   "kind": "clean",
+   "type": null,
+   "layout": 0,
+   "shown_name": "Daniel Eastwood",
+   "shown_id": "000-84-1984"
+  },
+  "L038": {
+   "kind": "clean",
+   "type": null,
+   "layout": 1,
+   "shown_name": "Jerome Thackeray",
+   "shown_id": "000-98-5957"
+  },
+  "L039": {
+   "kind": "clean",
+   "type": null,
+   "layout": 2,
+   "shown_name": "Renee Osei",
+   "shown_id": "000-56-4209"
+  },
+  "L040": {
+   "kind": "poor_scan",
+   "type": "poor_scan",
+   "layout": 3,
+   "shown_name": "Wesley Ferreira",
+   "shown_id": "000-55-9202"
+  },
+  "L041": {
+   "kind": "clean",
+   "type": null,
+   "layout": 0,
+   "shown_name": "Bianca Halvorsen",
+   "shown_id": "000-26-4861"
+  },
+  "L042": {
+   "kind": "poor_scan",
+   "type": "poor_scan",
+   "layout": 1,
+   "shown_name": "Simone Yamamoto",
+   "shown_id": "000-72-6480"
+  },
+  "L043": {
+   "kind": "planted",
+   "type": "last_name",
+   "layout": 2,
+   "shown_name": "Nolan Pemberton",
+   "shown_id": "000-73-1190"
+  },
+  "L044": {
+   "kind": "clean",
+   "type": null,
+   "layout": 3,
+   "shown_name": "Marcus Carmichael",
+   "shown_id": "000-73-1496"
+  },
+  "L045": {
+   "kind": "clean",
+   "type": null,
+   "layout": 0,
+   "shown_name": "Tobias Thackeray",
+   "shown_id": "000-28-1589"
+  },
+  "L046": {
+   "kind": "clean",
+   "type": null,
+   "layout": 1,
+   "shown_name": "Priya Rasmussen",
+   "shown_id": "000-88-5259"
+  },
+  "L047": {
+   "kind": "clean",
+   "type": null,
+   "layout": 2,
+   "shown_name": "Ingrid Thackeray",
+   "shown_id": "000-82-1554"
+  },
+  "L048": {
+   "kind": "clean",
+   "type": null,
+   "layout": 3,
+   "shown_name": "Stuart Nakamura",
+   "shown_id": "000-17-5500"
+  },
+  "L049": {
+   "kind": "harmless",
+   "type": "id_spacing",
+   "layout": 0,
+   "shown_name": "Yvonne Achterberg",
+   "shown_id": "000 23 1713"
+  },
+  "L050": {
+   "kind": "clean",
+   "type": null,
+   "layout": 1,
+   "shown_name": "Naomi Pemberton",
+   "shown_id": "000-56-4599"
+  }
+ }
+}

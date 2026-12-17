@@ -1,0 +1,6 @@
+pillow
+numpy
+rapidocr-onnxruntime
+pytest
+playwright
+anthropic

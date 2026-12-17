@@ -1,0 +1,13 @@
+# Rules for this repo
+- All data is synthetic. Every ID number starts with 000, every name is invented, and every letter carries a SAMPLE mark.
+- Never change the comparison rules, the confidence floor, or eval/prereg.yaml after looking at test results. Tune on data/practice only.
+- A reader returns unreadable for a field it can't read with confidence. It never guesses.
+- The review screen has no approve all, no free text, and no browser storage.
+- The public page makes no network requests.
+- Nothing in the repo names the author's employer, its clients, or any other real company, except public sources cited by URL.
+- American spelling. No em or en dashes in any file.
+- Nothing is pushed until Roanuk says proceed.
+- The API key lives in the ANTHROPIC_API_KEY environment variable or in .env. Never print it, never copy it into another file, never commit .env.
+- The local readers' run files in data/test are the record of the single test run. Do not rerun rapidocr or tesseract on data/test.
+- A Claude model reads data/test once. Fix the script and the prompt on data/practice first, and change neither after a test run.
+- Roanuk does his own review without knowing the answers. Never show him the answer key, or which letters carry a planted problem, before he has done it. Print counts, not letter IDs.
